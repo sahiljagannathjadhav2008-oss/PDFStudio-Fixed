@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<paths>
-    <cache-path name="outputs" path="pdfstudio/outputs/" />
-    <cache-path name="captures" path="pdfstudio/captures/" />
-</paths>
