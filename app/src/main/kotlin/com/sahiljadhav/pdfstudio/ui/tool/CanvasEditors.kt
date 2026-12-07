@@ -214,7 +214,7 @@ fun EditCanvas(vm: ToolViewModel, st: ToolUiState) {
                             val pt = pageWidthPt
                             val px = if (pt != null && pt > 0f) op.fontSize * w / pt else 0f
                             if (px > 0f) {
-                                val paint = android.graphics.Paint(android.graphics.Paint.ANTI_ALIAS_FLAG).apply { textSize = px; color = (0xFF000000.toInt() or op.color) }
+                                val paint = android.graphics.Paint(android.graphics.Paint.ANTI_ALIAS_FLAG).apply { textSize = px; this.color = (0xFF000000.toInt() or op.color) }
                                 drawIntoCanvas { c -> op.text.split('\n').forEachIndexed { i, line -> c.nativeCanvas.drawText(line, op.x * w, op.y * h + px + i * px * 1.25f, paint) } }
                             }
                             drawCircle(Color(0xFF000000.toInt() or op.color), 4f, Offset(op.x * w, op.y * h))
